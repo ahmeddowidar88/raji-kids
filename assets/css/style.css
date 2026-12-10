@@ -666,7 +666,7 @@ svg{display:block}
   .menu-toggle{display:inline-flex}
   .header-phone{display:none}
   .hero__slide{grid-template-columns:1fr;gap:0;padding:0;min-height:auto}
-  .hero__media{order:-1;height:auto;aspect-ratio:4/3}
+  .hero__media{order:-1;height:auto;aspect-ratio:1/1}
   .hero__media img{height:100%;object-position:center 4%}
   .hero__copy{padding:34px var(--pad) 42px;max-width:none}
   .dual{grid-template-columns:1fr}
