@@ -175,6 +175,7 @@
       timer = setInterval(function () { go(idx + 1); }, 6500);
     }
     go(0); play();
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){ hero.classList.add('is-live'); }); });
     dotsWrap && dotsWrap.addEventListener('click', function (e) {
       var b = e.target.closest('[data-slide]');
       if (!b) return;
